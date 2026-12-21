@@ -21,7 +21,8 @@
         "lint:fix": "pnpm exec biome lint --write",
         "lint:check": "pnpm exec biome check --write",
         "ts:check": "tsc",
-        "test:types": "tsc -p tsconfig.type-tests.json"
+        "test:types": "tsc -p tsconfig.type-tests.json",
+        "test": "node --test test/*.test.ts"
     },
     "repository": {
         "url": "https://github.com/Carasent-ASMA/asma-event-bus.git"
